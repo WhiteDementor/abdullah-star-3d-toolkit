@@ -1,6 +1,6 @@
 # Manual release verification
 
-Status: pending. Save a copy of your scene before testing.
+Status: maintainer reports initial successful operation (2026-12-14); individual test cases and 3ds Max version remain unverified. Save a copy of your scene before testing.
 
 | Test | Expected result | Status |
 |---|---|---|
