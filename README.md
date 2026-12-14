@@ -14,7 +14,11 @@ Generate vertical ribbed/fluted cabinet fronts as geometry using the dimensions 
 - Optional original material copying and hiding of original fronts.
 - Editable UVW mapping and batch undo.
 
-## Installation
+## Cabinet Builder (v0.27.1)
+
+A self-contained MAXScript launcher with a bundled Python/MAXScript implementation for parametric cabinet modeling. Includes cabinet runs, door styles, countertops, plinths, shelving, appliance tools and visual planning. Target environment: 3ds Max 2023, centimeters, system scale 1.0. Run `scripts/CabinetBuilder.ms` using Scripting > Run Script. It extracts its bundled runtime into the user's local application data directory and opens the builder. See [Cabinet Builder notes](docs/CABINET_BUILDER.md). This build is an alpha; public-repository runtime testing remains pending.
+
+## Installation (Striped Door Generator)
 
 1. Download or clone the repository.
 2. Open a backup or disposable scene in 3ds Max.
@@ -26,7 +30,7 @@ Generate vertical ribbed/fluted cabinet fronts as geometry using the dimensions 
 
 Defaults: 20 mm strip, 5 mm groove, 3 mm relief, 18 mm thickness when not matching an existing door. Cabinet clearances default to 3 mm per edge.
 
-## Compatibility and limitations
+## Compatibility and limitations (Striped Door Generator)
 
 Target: 3ds Max 2021–2025; initial operation reported successful by the maintainer, but specific versions and test cases have not yet been documented. The script estimates extents from bounding boxes; curved and tapered targets are not contour-matched. Check local orientation and rotated or mirrored objects. No client scenes or commercial assets are included.
 
