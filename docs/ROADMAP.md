@@ -6,7 +6,7 @@
 - Collect reproducible bug reports.
 
 ## Future candidates (not yet included)
-- Protected-border door replacement.
+- Test the included Door Replacer v0.1 prototype; develop a separate protected-border resizing mode.
 - Continue testing and documenting the included Cabinet Builder v0.27.1.
 - Manufacturing cut-list export.
 - Toolbar integration.
