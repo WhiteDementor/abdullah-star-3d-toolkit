@@ -1,5 +1,9 @@
 # Changelog
 
+## Development update — 2026-12-14
+- Add the existing Cabinet Builder v0.27.1 self-contained launcher and embedded source package.
+- Document launch requirements and source extraction. Public-build runtime tests remain pending.
+
 ## 0.1.0-alpha — private release candidate
 - Include existing Striped Door Generator v0.2 source.
 - Add usage documentation, contribution guide, test plan and roadmap.
