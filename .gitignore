@@ -1,0 +1,7 @@
+*.max
+*.max.bak
+*.bak
+*.mse
+*.mzp
+Thumbs.db
+.DS_Store
