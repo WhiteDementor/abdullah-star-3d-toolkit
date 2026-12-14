@@ -2,7 +2,7 @@
 
 A toolkit for cabinet modeling and interior design in Autodesk 3ds Max, intended to reduce repetitive work through readable MAXScript tools.
 
-**Status: private alpha, v0.1.0-alpha.** Runtime verification and license approval are pending.
+**Status: alpha, v0.1.0-alpha.** Initial operation confirmed by the maintainer; detailed compatibility testing is pending.
 
 ## Striped Door Generator (v0.2)
 
@@ -28,10 +28,10 @@ Defaults: 20 mm strip, 5 mm groove, 3 mm relief, 18 mm thickness when not matchi
 
 ## Compatibility and limitations
 
-Target: 3ds Max 2021–2025; not yet runtime-tested. The script estimates extents from bounding boxes; curved and tapered targets are not contour-matched. Check local orientation and rotated or mirrored objects. No client scenes or commercial assets are included.
+Target: 3ds Max 2021–2025; initial operation reported successful by the maintainer, but specific versions and test cases have not yet been documented. The script estimates extents from bounding boxes; curved and tapered targets are not contour-matched. Check local orientation and rotated or mirrored objects. No client scenes or commercial assets are included.
 
 See the [manual test plan](docs/TESTING.md) and [roadmap](docs/ROADMAP.md).
 
 ## License
 
-MIT is proposed, pending maintainer approval. No public license grant is made at this staging stage. This project is independent of Autodesk.
+Released under the [MIT License](LICENSE). This project is independent of Autodesk.
