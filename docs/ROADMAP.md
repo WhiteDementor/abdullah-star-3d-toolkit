@@ -7,7 +7,7 @@
 
 ## Future candidates (not yet included)
 - Protected-border door replacement.
-- Parametric panel-based cabinet generation.
+- Continue testing and documenting the included Cabinet Builder v0.27.1.
 - Manufacturing cut-list export.
 - Toolbar integration.
 
