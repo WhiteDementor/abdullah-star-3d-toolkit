@@ -14,6 +14,12 @@ Generate vertical ribbed/fluted cabinet fronts as geometry using the dimensions 
 - Optional original material copying and hiding of original fronts.
 - Editable UVW mapping and batch undo.
 
+## Cabinet Door Replacer (v0.1 — experimental)
+
+Batch-fit a selected replacement door design to the dimensions of existing doors or geometry groups. Configure local axes, size offsets, alignment anchors and optional material copying. Original doors are hidden rather than deleted.
+
+**Important:** this early prototype scales the entire door, including frames, grooves and bevels. It does not implement protected-border resizing. Runtime verification is pending. Run `scripts/DoorReplacer.ms` using Scripting > Run Script, in a disposable scene. See [usage and examples](docs/DOOR_REPLACER.md).
+
 ## Cabinet Builder (v0.27.1)
 
 A self-contained MAXScript launcher with a bundled Python/MAXScript implementation for parametric cabinet modeling. Includes cabinet runs, door styles, countertops, plinths, shelving, appliance tools and visual planning. Target environment: 3ds Max 2023, centimeters, system scale 1.0. Run `scripts/CabinetBuilder.ms` using Scripting > Run Script. It extracts its bundled runtime into the user's local application data directory and opens the builder. See [Cabinet Builder notes](docs/CABINET_BUILDER.md). This build is an alpha; public-repository runtime testing remains pending.
