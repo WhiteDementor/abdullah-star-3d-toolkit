@@ -1,0 +1,14 @@
+# Roadmap
+
+## v0.1.0-alpha
+- Include Striped Door Generator v0.2.
+- Run manual compatibility checks and add screenshots of actual results.
+- Collect reproducible bug reports.
+
+## Future candidates (not yet included)
+- Protected-border door replacement.
+- Parametric panel-based cabinet generation.
+- Manufacturing cut-list export.
+- Toolbar integration.
+
+Add only independently authored, redistributable code and assets. Keep client designs private.
